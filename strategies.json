@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.3.0",
-  "generated_at": "2026-12-20T18:12:08Z",
+  "schema_version": "1.4.0",
+  "generated_at": "2026-12-20T18:20:58Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797790321,
-    "iso": "2026-12-20T18:12:01Z",
+    "epoch": 1797790852,
+    "iso": "2026-12-20T18:20:52Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -18,7 +18,7 @@
     "freshness": {
       "as_of": "2026-12-20T10:00:00Z",
       "as_of_epoch": 1797760800,
-      "age_hours": 8.2,
+      "age_hours": 8.35,
       "is_stale": false,
       "tolerance_hours": 48.0,
       "baseline_mode": "now",
@@ -1276,7 +1276,8 @@
             "l": 46306.5,
             "c": 46570.4
           }
-        ]
+        ],
+        "gaps": []
       },
       {
         "key": "tp",
@@ -1385,7 +1386,8 @@
             "l": 46306.5,
             "c": 46570.4
           }
-        ]
+        ],
+        "gaps": []
       },
       {
         "key": "timeout",
@@ -1662,7 +1664,8 @@
             "l": 73988.5,
             "c": 74438.9
           }
-        ]
+        ],
+        "gaps": []
       }
     ],
     "geometry": {
@@ -1682,7 +1685,7 @@
     "freshness": {
       "as_of": "2026-12-20T16:00:00Z",
       "as_of_epoch": 1797782400,
-      "age_hours": 2.2,
+      "age_hours": 2.35,
       "is_stale": false,
       "tolerance_hours": 14.0,
       "baseline_mode": "now",
