@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.4.0",
-  "generated_at": "2026-12-20T19:12:07Z",
+  "schema_version": "1.4.1",
+  "generated_at": "2026-12-20T19:27:55Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797793921,
-    "iso": "2026-12-20T19:12:01Z",
+    "epoch": 1797794875,
+    "iso": "2026-12-20T19:27:55Z",
+    "run_iso": "2026-12-20T19:27:55Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -18,7 +19,7 @@
     "freshness": {
       "as_of": "2026-12-20T10:00:00Z",
       "as_of_epoch": 1797760800,
-      "age_hours": 9.2,
+      "age_hours": 9.47,
       "is_stale": false,
       "tolerance_hours": 48.0,
       "baseline_mode": "now",
@@ -1685,7 +1686,7 @@
     "freshness": {
       "as_of": "2026-12-20T16:00:00Z",
       "as_of_epoch": 1797782400,
-      "age_hours": 3.2,
+      "age_hours": 3.47,
       "is_stale": false,
       "tolerance_hours": 14.0,
       "baseline_mode": "now",

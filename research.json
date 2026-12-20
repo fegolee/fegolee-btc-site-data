@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.4.0",
-  "generated_at": "2026-12-20T19:12:08Z",
+  "schema_version": "1.4.1",
+  "generated_at": "2026-12-20T19:27:55Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797793921,
-    "iso": "2026-12-20T19:12:01Z",
+    "epoch": 1797794875,
+    "iso": "2026-12-20T19:27:55Z",
+    "run_iso": "2026-12-20T19:27:55Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -16,7 +17,7 @@
       "freshness": {
         "as_of": "2026-12-20T16:40:00Z",
         "as_of_epoch": 1797784800,
-        "age_hours": 2.53,
+        "age_hours": 2.8,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -32,7 +33,7 @@
       "freshness": {
         "as_of": "2026-12-20T16:40:00Z",
         "as_of_epoch": 1797784800,
-        "age_hours": 2.53,
+        "age_hours": 2.8,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -48,7 +49,7 @@
       "freshness": {
         "as_of": "2026-12-20T16:00:00Z",
         "as_of_epoch": 1797782400,
-        "age_hours": 3.2,
+        "age_hours": 3.47,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -64,7 +65,7 @@
       "freshness": {
         "as_of": "2026-12-20T16:00:00Z",
         "as_of_epoch": 1797782400,
-        "age_hours": 3.2,
+        "age_hours": 3.47,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -80,7 +81,7 @@
       "freshness": {
         "as_of": "2026-12-19T23:00:00Z",
         "as_of_epoch": 1797721200,
-        "age_hours": 20.2,
+        "age_hours": 20.47,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -92,11 +93,11 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 9694,
+      "rows": 9695,
       "freshness": {
-        "as_of": "2026-12-20T18:45:00Z",
-        "as_of_epoch": 1797792300,
-        "age_hours": 0.45,
+        "as_of": "2026-12-20T19:15:00Z",
+        "as_of_epoch": 1797794100,
+        "age_hours": 0.22,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -108,11 +109,11 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8430,
+      "rows": 8431,
       "freshness": {
-        "as_of": "2026-12-20T18:45:00Z",
-        "as_of_epoch": 1797792300,
-        "age_hours": 0.45,
+        "as_of": "2026-12-20T19:15:00Z",
+        "as_of_epoch": 1797794100,
+        "age_hours": 0.22,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -128,7 +129,7 @@
       "freshness": {
         "as_of": "2026-12-18T14:30:00Z",
         "as_of_epoch": 1797604200,
-        "age_hours": 52.7,
+        "age_hours": 52.97,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -144,7 +145,7 @@
       "freshness": {
         "as_of": "2026-12-18T00:00:00Z",
         "as_of_epoch": 1797552000,
-        "age_hours": 67.2,
+        "age_hours": 67.47,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -160,7 +161,7 @@
       "freshness": {
         "as_of": "2026-12-19T00:00:00Z",
         "as_of_epoch": 1797638400,
-        "age_hours": 43.2,
+        "age_hours": 43.47,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -176,7 +177,7 @@
       "freshness": {
         "as_of": "2026-12-20T02:00:00Z",
         "as_of_epoch": 1797732000,
-        "age_hours": 17.2,
+        "age_hours": 17.47,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -188,6 +189,18 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-21",
+      "line": "契约 1.4.1：三份共用一个 generated_at——「它们是一批」此前靠运气成立"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "展示站数据：2026-12-20T19:12:08Z"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "展示站数据：2026-12-20T18:42:37Z"
+    },
     {
       "date": "2026-12-21",
       "line": "例行日志也印 freshness 块数——一个覆盖数只在失败时才露面，等于它从不作证"
@@ -335,22 +348,10 @@
     {
       "date": "2026-12-20",
       "line": "修掉一个手算的数：230 / 8212 个日块，不是「约 400」"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "预测器测空，而压死它的是我事后才想到的那条判据"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "Readouts snapshot 2026-12-20"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "冻结「哪些止损该跳过」的预测器检验（规则先写、结果未看）"
     }
   ],
   "research_log_dropped": 0,
-  "research_log_merges": 10,
+  "research_log_merges": 11,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {
     "id": "Q29",
