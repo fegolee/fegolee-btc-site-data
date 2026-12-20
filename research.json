@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-20T16:12:08Z",
+  "generated_at": "2026-12-20T17:12:07Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797783122,
-    "iso": "2026-12-20T16:12:02Z",
+    "epoch": 1797786721,
+    "iso": "2026-12-20T17:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -12,11 +12,11 @@
     {
       "key": "flow_1m",
       "group": "orderflow",
-      "rows": 2087192,
+      "rows": 2087561,
       "freshness": {
-        "as_of": "2026-12-20T10:31:00Z",
-        "as_of_epoch": 1797762660,
-        "age_hours": 5.68,
+        "as_of": "2026-12-20T16:40:00Z",
+        "as_of_epoch": 1797784800,
+        "age_hours": 0.53,
         "tolerance_hours": 8,
         "is_stale": false,
         "baseline": "now"
@@ -27,11 +27,11 @@
     {
       "key": "metrics_5m",
       "group": "orderflow",
-      "rows": 417303,
+      "rows": 417377,
       "freshness": {
-        "as_of": "2026-12-20T10:30:00Z",
-        "as_of_epoch": 1797762600,
-        "age_hours": 5.7,
+        "as_of": "2026-12-20T16:40:00Z",
+        "as_of_epoch": 1797784800,
+        "age_hours": 0.53,
         "tolerance_hours": 8,
         "is_stale": false,
         "baseline": "now"
@@ -42,11 +42,11 @@
     {
       "key": "funding",
       "group": "orderflow",
-      "rows": 4349,
+      "rows": 4350,
       "freshness": {
-        "as_of": "2026-12-20T08:00:00Z",
-        "as_of_epoch": 1797753600,
-        "age_hours": 8.2,
+        "as_of": "2026-12-20T16:00:00Z",
+        "as_of_epoch": 1797782400,
+        "age_hours": 1.2,
         "tolerance_hours": 14,
         "is_stale": false,
         "baseline": "now"
@@ -57,11 +57,11 @@
     {
       "key": "dvol_1h",
       "group": "orderflow",
-      "rows": 35537,
+      "rows": 35543,
       "freshness": {
-        "as_of": "2026-12-20T10:00:00Z",
-        "as_of_epoch": 1797760800,
-        "age_hours": 6.2,
+        "as_of": "2026-12-20T16:00:00Z",
+        "as_of_epoch": 1797782400,
+        "age_hours": 1.2,
         "tolerance_hours": 9,
         "is_stale": false,
         "baseline": "now"
@@ -76,7 +76,7 @@
       "freshness": {
         "as_of": "2026-12-19T23:00:00Z",
         "as_of_epoch": 1797721200,
-        "age_hours": 17.2,
+        "age_hours": 18.2,
         "tolerance_hours": 48,
         "is_stale": false,
         "baseline": "now"
@@ -87,11 +87,11 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 9683,
+      "rows": 9686,
       "freshness": {
-        "as_of": "2026-12-20T16:00:00Z",
-        "as_of_epoch": 1797782400,
-        "age_hours": 0.2,
+        "as_of": "2026-12-20T16:45:00Z",
+        "as_of_epoch": 1797785100,
+        "age_hours": 0.45,
         "tolerance_hours": 2,
         "is_stale": false,
         "baseline": "now"
@@ -102,11 +102,11 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8419,
+      "rows": 8422,
       "freshness": {
-        "as_of": "2026-12-20T16:00:00Z",
-        "as_of_epoch": 1797782400,
-        "age_hours": 0.2,
+        "as_of": "2026-12-20T16:45:00Z",
+        "as_of_epoch": 1797785100,
+        "age_hours": 0.45,
         "tolerance_hours": 2,
         "is_stale": false,
         "baseline": "now"
@@ -121,7 +121,7 @@
       "freshness": {
         "as_of": "2026-12-18T14:30:00Z",
         "as_of_epoch": 1797604200,
-        "age_hours": 49.7,
+        "age_hours": 50.7,
         "tolerance_hours": 132.0,
         "is_stale": false,
         "baseline": "now"
@@ -136,7 +136,7 @@
       "freshness": {
         "as_of": "2026-12-18T00:00:00Z",
         "as_of_epoch": 1797552000,
-        "age_hours": 64.2,
+        "age_hours": 65.2,
         "tolerance_hours": 132.0,
         "is_stale": false,
         "baseline": "now"
@@ -151,7 +151,7 @@
       "freshness": {
         "as_of": "2026-12-19T00:00:00Z",
         "as_of_epoch": 1797638400,
-        "age_hours": 40.2,
+        "age_hours": 41.2,
         "tolerance_hours": 72.0,
         "is_stale": false,
         "baseline": "now"
@@ -166,7 +166,7 @@
       "freshness": {
         "as_of": "2026-12-20T02:00:00Z",
         "as_of_epoch": 1797732000,
-        "age_hours": 14.2,
+        "age_hours": 15.2,
         "tolerance_hours": 72.0,
         "is_stale": false,
         "baseline": "now"
@@ -177,6 +177,22 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-20",
+      "line": "时刻格式钉死：一个「恰好成立」的性质，不写进约定就是一颗雷"
+    },
+    {
+      "date": "2026-12-20",
+      "line": "修容差：一道 fail-closed 闸门的容差设在四舍五入的界上，会把线停掉"
+    },
+    {
+      "date": "2026-12-20",
+      "line": "算术闸门：七道闸门都看不见「管子通着、里面流的是错的」"
+    },
+    {
+      "date": "2026-12-20",
+      "line": "展示站数据：2026-12-20T16:12:08Z"
+    },
     {
       "date": "2026-12-20",
       "line": "freshness 的键集合从「恰好齐全」变成一条守着的保证"
@@ -320,25 +336,9 @@
     {
       "date": "2026-12-20",
       "line": "共用 checkout：从扫走那一侧补一条——「一条命令里做完」救不了提交的人"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "Readouts snapshot 2026-12-20"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "共用 checkout：暂存就等于交给下一个提交的人"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "carry 容量：卡住它的不是深度，是持有期——而我预期的瓶颈排在最后一位"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "CLAUDE.md：「拿胜率换盈亏比」两头落空，以及单调的梯子不花 α"
     }
   ],
-  "research_log_dropped": 1,
+  "research_log_dropped": 0,
   "research_log_merges": 6,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {

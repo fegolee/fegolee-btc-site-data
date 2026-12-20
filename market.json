@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-20T16:12:08Z",
+  "generated_at": "2026-12-20T17:12:07Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797783122,
-    "iso": "2026-12-20T16:12:02Z",
+    "epoch": 1797786721,
+    "iso": "2026-12-20T17:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -14,7 +14,7 @@
     "freshness": {
       "as_of": "2026-12-18T00:00:00Z",
       "as_of_epoch": 1797552000,
-      "age_hours": 64.2,
+      "age_hours": 65.2,
       "tolerance_hours": 132.0,
       "is_stale": false,
       "baseline": "now"
@@ -100,16 +100,16 @@
     },
     "open_interest": {
       "btc": 111791.384,
-      "usd_notional": 5198578834.46,
+      "usd_notional": 5222356861.84,
       "change_1h_pct": 0.0583,
       "change_24h_pct": -3.1384,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
       "unit_note": "`btc` 是原始读数（基础币数量）；`usd_notional` = btc × 同一行的 price，是**单位换算不是估算**。网站要显示美元请用 usd_notional，别拿 btc 当美元。"
     },
     "depth": {
-      "bid_usd": 52348285.54,
-      "ask_usd": 49308085.22,
-      "delta_usd": 3040200.31,
+      "bid_usd": 48345207.17,
+      "ask_usd": 51137513.84,
+      "delta_usd": -2792306.66,
       "interval": "4h",
       "range_pct": 1,
       "market": "spot",
@@ -121,12 +121,12 @@
         "Kraken",
         "Bitfinex"
       ],
-      "imbalance": "bid_dominant",
-      "as_of": "2026-12-20T16:11:47Z",
+      "imbalance": "ask_dominant",
+      "as_of": "2026-12-20T17:11:17Z",
       "freshness": {
-        "as_of": "2026-12-20T16:11:47Z",
-        "as_of_epoch": 1797783107,
-        "age_hours": 0.0,
+        "as_of": "2026-12-20T17:11:17Z",
+        "as_of_epoch": 1797786677,
+        "age_hours": 0.01,
         "tolerance_hours": 2.0,
         "is_stale": false,
         "baseline": "now"
@@ -134,16 +134,16 @@
       "note": "interval 是**实际取到**的粒度，不是请求的那个——网站请按这个字段标注，别写死 1h。"
     },
     "freshness": {
-      "as_of": "2026-12-20T16:00:00Z",
-      "as_of_epoch": 1797782400,
-      "age_hours": 0.2,
+      "as_of": "2026-12-20T16:45:00Z",
+      "as_of_epoch": 1797785100,
+      "age_hours": 0.45,
       "tolerance_hours": 2.0,
       "is_stale": false,
       "baseline": "now"
     },
-    "as_of": "2026-12-20T16:00:00Z",
-    "price_usd": 46502.5,
-    "basis_pct": -0.0613,
+    "as_of": "2026-12-20T16:45:00Z",
+    "price_usd": 46715.2,
+    "basis_pct": -0.0504,
     "regime": "active"
   }
 }
