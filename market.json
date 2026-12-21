@@ -1,10 +1,10 @@
 {
   "schema_version": "1.5.0",
-  "generated_at": "2026-12-21T07:12:01Z",
+  "generated_at": "2026-12-21T07:31:54Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797837121,
-    "iso": "2026-12-21T07:12:01Z",
+    "epoch": 1797838314,
+    "iso": "2026-12-21T07:31:54Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -14,7 +14,7 @@
     "freshness": {
       "as_of": "2026-12-20T00:00:00Z",
       "as_of_epoch": 1797724800,
-      "age_hours": 31.2,
+      "age_hours": 31.53,
       "is_stale": false,
       "tolerance_hours": 132.0,
       "baseline_mode": "now",
@@ -102,16 +102,16 @@
     },
     "open_interest": {
       "btc": 113862.172,
-      "usd_notional": 5218656315.49,
+      "usd_notional": 5223552388.89,
       "change_1h_pct": 0.1702,
       "change_24h_pct": 0.6154,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
       "unit_note": "`btc` 是原始读数（基础币数量）；`usd_notional` = btc × 同一行的 price，是**单位换算不是估算**。网站要显示美元请用 usd_notional，别拿 btc 当美元。"
     },
     "depth": {
-      "bid_usd": 48639640.88,
-      "ask_usd": 48849946.7,
-      "delta_usd": -210305.82,
+      "bid_usd": 63185996.23,
+      "ask_usd": 47930196.05,
+      "delta_usd": 15255800.18,
       "interval": "4h",
       "range_pct": 1,
       "market": "spot",
@@ -123,12 +123,12 @@
         "Kraken",
         "Bitfinex"
       ],
-      "imbalance": "balanced",
-      "as_of": "2026-12-21T07:12:05Z",
+      "imbalance": "bid_dominant",
+      "as_of": "2026-12-21T07:31:15Z",
       "freshness": {
-        "as_of": "2026-12-21T07:12:05Z",
-        "as_of_epoch": 1797837125,
-        "age_hours": -0.0,
+        "as_of": "2026-12-21T07:31:15Z",
+        "as_of_epoch": 1797838275,
+        "age_hours": 0.01,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -137,34 +137,34 @@
       "note": "interval 是**实际取到**的粒度，不是请求的那个——网站请按这个字段标注，别写死 1h。"
     },
     "freshness": {
-      "as_of": "2026-12-21T07:00:00Z",
-      "as_of_epoch": 1797836400,
-      "age_hours": 0.2,
+      "as_of": "2026-12-21T07:15:00Z",
+      "as_of_epoch": 1797837300,
+      "age_hours": 0.28,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "as_of": "2026-12-21T07:00:00Z",
-    "price_usd": 45833.1,
-    "basis_pct": -0.0486,
+    "as_of": "2026-12-21T07:15:00Z",
+    "price_usd": 45876.1,
+    "basis_pct": -0.0386,
     "regime": "active"
   },
   "aggregate": {
     "source": "CoinGlass（衍生品聚合，5 分钟一轮）",
-    "open_interest_usd": 35426851222.06,
+    "open_interest_usd": 35530692625.47,
     "funding": {
-      "rate_pct_per_8h": 0.003657,
-      "annualized_pct": 4.004,
+      "rate_pct_per_8h": 0.004259,
+      "annualized_pct": 4.664,
       "weighting": "oi_weighted",
       "scope": "全市场 BTC 合计（22 家）",
       "source_unit_note": "CoinGlass `oi-weight-history` 的 `close` **本身就是百分数**，这里一个乘法都没做。本仓库为这件事付过代价：同一个名字在两个源里一个是分数一个是百分数，再乘一次 100 就错了 100 倍，而那个错已经发到公开渠道六次。**带周期的量必须连区间读**：这是每 8 小时的，年化在旁边那个字段。 口径是量出来的不是读文档读出来的：同一个端点带/不带 `exchange_list` 各取一次、比同一根桶 —— OI 与资金费率**逐位相同**（参数被忽略 ⇒ 本来就是全市场），只有爆仓那条不带就取不到（⇒ 它真的只有我们问的那几家）。我们那 6 家实测只占全市场 OI 的 39.0%。"
     },
     "long_short": null,
     "liquidation_24h": {
-      "long_usd": 97006224.56,
-      "short_usd": 44640631.46,
-      "total_usd": 141646856.02,
+      "long_usd": 97077714.79,
+      "short_usd": 44860863.88,
+      "total_usd": 141938578.67,
       "window_hours": 24,
       "scope": "全市场合计（数据源 All 行）",
       "exchanges_n": 10,
@@ -182,13 +182,13 @@
         "note": "**不是全网。** 网站若要显示它，必须按 `basis` 与 `scope` 如实标注（例如「币安人数多空比」），不许写成「全网多空比例」。"
       }
     },
-    "as_of": "2026-12-21T07:09:23Z",
+    "as_of": "2026-12-21T07:29:29Z",
     "freshness": {
-      "as_of": "2026-12-21T07:09:23Z",
-      "as_of_epoch": 1797836963,
+      "as_of": "2026-12-21T07:29:29Z",
+      "as_of_epoch": 1797838169,
       "age_hours": 0.04,
       "is_stale": false,
-      "tolerance_hours": 0.5,
+      "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
