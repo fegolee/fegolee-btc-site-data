@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-21T16:41:16Z",
+  "generated_at": "2026-12-21T16:58:21Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797871276,
-    "iso": "2026-12-21T16:41:16Z",
+    "epoch": 1797872301,
+    "iso": "2026-12-21T16:58:21Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -20,7 +20,7 @@
     "freshness": {
       "as_of": "2026-12-21T00:00:00Z",
       "as_of_epoch": 1797811200,
-      "age_hours": 16.69,
+      "age_hours": 16.97,
       "is_stale": false,
       "tolerance_hours": 132.0,
       "baseline_mode": "now",
@@ -108,16 +108,16 @@
     },
     "open_interest": {
       "btc": 117077.873,
-      "usd_notional": 5285223005.26,
+      "usd_notional": 5307748788.03,
       "change_1h_pct": 0.1304,
       "change_24h_pct": 4.7289,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
       "unit_note": "`btc` 是原始读数（基础币数量）；`usd_notional` = btc × 同一行的 price，是**单位换算不是估算**。网站要显示美元请用 usd_notional，别拿 btc 当美元。"
     },
     "depth": {
-      "bid_usd": 54170955.88,
-      "ask_usd": 56111686.23,
-      "delta_usd": -1940730.35,
+      "bid_usd": 58823755.72,
+      "ask_usd": 45583150.66,
+      "delta_usd": 13240605.06,
       "interval": "4h",
       "range_pct": 1,
       "market": "spot",
@@ -129,11 +129,11 @@
         "Kraken",
         "Bitfinex"
       ],
-      "imbalance": "balanced",
-      "as_of": "2026-12-21T16:40:42Z",
+      "imbalance": "bid_dominant",
+      "as_of": "2026-12-21T16:57:50Z",
       "freshness": {
-        "as_of": "2026-12-21T16:40:42Z",
-        "as_of_epoch": 1797871242,
+        "as_of": "2026-12-21T16:57:50Z",
+        "as_of_epoch": 1797872270,
         "age_hours": 0.01,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -143,34 +143,34 @@
       "note": "interval 是**实际取到**的粒度，不是请求的那个——网站请按这个字段标注，别写死 1h。"
     },
     "freshness": {
-      "as_of": "2026-12-21T16:30:00Z",
-      "as_of_epoch": 1797870600,
-      "age_hours": 0.19,
+      "as_of": "2026-12-21T16:45:00Z",
+      "as_of_epoch": 1797871500,
+      "age_hours": 0.22,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "as_of": "2026-12-21T16:30:00Z",
-    "price_usd": 45142.8,
-    "basis_pct": -0.044,
+    "as_of": "2026-12-21T16:45:00Z",
+    "price_usd": 45335.2,
+    "basis_pct": -0.0371,
     "regime": "active"
   },
   "aggregate": {
     "source": "CoinGlass（衍生品聚合，5 分钟一轮）",
-    "open_interest_usd": 35561190630.01,
+    "open_interest_usd": 35536752672.21,
     "funding": {
-      "rate_pct_per_8h": 0.004854,
-      "annualized_pct": 5.315,
+      "rate_pct_per_8h": 0.005294,
+      "annualized_pct": 5.797,
       "weighting": "oi_weighted",
       "scope": "全市场 BTC 合计（22 家）",
       "source_unit_note": "CoinGlass `oi-weight-history` 的 `close` **本身就是百分数**，这里一个乘法都没做。本仓库为这件事付过代价：同一个名字在两个源里一个是分数一个是百分数，再乘一次 100 就错了 100 倍，而那个错已经发到公开渠道六次。**带周期的量必须连区间读**：这是每 8 小时的，年化在旁边那个字段。 口径是量出来的不是读文档读出来的：同一个端点带/不带 `exchange_list` 各取一次、比同一根桶 —— OI 与资金费率**逐位相同**（参数被忽略 ⇒ 本来就是全市场），只有爆仓那条不带就取不到（⇒ 它真的只有我们问的那几家）。我们那 6 家实测只占全市场 OI 的 39.0%。"
     },
     "long_short": null,
     "liquidation_24h": {
-      "long_usd": 87028010.41,
-      "short_usd": 20965313.52,
-      "total_usd": 107993323.93,
+      "long_usd": 87559422.63,
+      "short_usd": 20748207.39,
+      "total_usd": 108307630.02,
       "window_hours": 24,
       "scope": "全市场合计（数据源 All 行）",
       "exchanges_n": 10,
@@ -188,11 +188,11 @@
         "note": "**不是全网。** 网站若要显示它，必须按 `basis` 与 `scope` 如实标注（例如「币安人数多空比」），不许写成「全网多空比例」。"
       }
     },
-    "as_of": "2026-12-21T16:37:01Z",
+    "as_of": "2026-12-21T16:57:06Z",
     "freshness": {
-      "as_of": "2026-12-21T16:37:01Z",
-      "as_of_epoch": 1797871021,
-      "age_hours": 0.07,
+      "as_of": "2026-12-21T16:57:06Z",
+      "as_of_epoch": 1797872226,
+      "age_hours": 0.02,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
