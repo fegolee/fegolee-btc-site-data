@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.4.2",
-  "generated_at": "2026-12-21T05:12:01Z",
+  "schema_version": "1.5.0",
+  "generated_at": "2026-12-21T06:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797829921,
-    "iso": "2026-12-21T05:12:01Z",
+    "epoch": 1797833521,
+    "iso": "2026-12-21T06:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -16,7 +16,7 @@
       "freshness": {
         "as_of": "2026-12-21T05:00:00Z",
         "as_of_epoch": 1797829200,
-        "age_hours": 0.2,
+        "age_hours": 1.2,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -32,7 +32,7 @@
       "freshness": {
         "as_of": "2026-12-21T05:00:00Z",
         "as_of_epoch": 1797829200,
-        "age_hours": 0.2,
+        "age_hours": 1.2,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -48,7 +48,7 @@
       "freshness": {
         "as_of": "2026-12-21T00:00:00Z",
         "as_of_epoch": 1797811200,
-        "age_hours": 5.2,
+        "age_hours": 6.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -64,7 +64,7 @@
       "freshness": {
         "as_of": "2026-12-21T05:00:00Z",
         "as_of_epoch": 1797829200,
-        "age_hours": 0.2,
+        "age_hours": 1.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -80,7 +80,7 @@
       "freshness": {
         "as_of": "2026-12-19T23:00:00Z",
         "as_of_epoch": 1797721200,
-        "age_hours": 30.2,
+        "age_hours": 31.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -92,10 +92,10 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 9733,
+      "rows": 9737,
       "freshness": {
-        "as_of": "2026-12-21T05:00:00Z",
-        "as_of_epoch": 1797829200,
+        "as_of": "2026-12-21T06:00:00Z",
+        "as_of_epoch": 1797832800,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -108,10 +108,10 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8469,
+      "rows": 8473,
       "freshness": {
-        "as_of": "2026-12-21T05:00:00Z",
-        "as_of_epoch": 1797829200,
+        "as_of": "2026-12-21T06:00:00Z",
+        "as_of_epoch": 1797832800,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -128,7 +128,7 @@
       "freshness": {
         "as_of": "2026-12-20T05:00:00Z",
         "as_of_epoch": 1797742800,
-        "age_hours": 24.2,
+        "age_hours": 25.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -144,7 +144,7 @@
       "freshness": {
         "as_of": "2026-12-18T00:00:00Z",
         "as_of_epoch": 1797552000,
-        "age_hours": 77.2,
+        "age_hours": 78.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -160,7 +160,7 @@
       "freshness": {
         "as_of": "2026-12-20T00:00:00Z",
         "as_of_epoch": 1797724800,
-        "age_hours": 29.2,
+        "age_hours": 30.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -176,7 +176,7 @@
       "freshness": {
         "as_of": "2026-12-21T02:00:00Z",
         "as_of_epoch": 1797818400,
-        "age_hours": 3.2,
+        "age_hours": 4.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -188,6 +188,30 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-21",
+      "line": "`write_all` 的第二个调用方 —— 而我 grep 的是一个文件，规矩写的是「一律全仓库、一律 AST」"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "展示站契约 1.5.0：全网聚合块，而三个口径里**两个「差了几倍」指向的是没坏的东西**"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "Readouts snapshot 2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "源健康第⑤把尺子：部署读数 + 「新判据出生在『不知道』那一档」"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "源健康：带闸门的源改判「闸门之前的候选数」，而五个 kind 的容忍是从分布中间取的"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "展示站数据：2026-12-21T05:12:09Z"
+    },
     {
       "date": "2026-12-21",
       "line": "carry 的正常解仓路径：它不是第二条平仓路径，是把时限从哨兵拉回现在"
@@ -323,30 +347,6 @@
     {
       "date": "2026-12-21",
       "line": "费率档位：两个假设描述不了同一个账号，而保守那一侧让 carry 不过闸门"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "Readouts snapshot 2026-12-21"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "量出 raw 的 5 分钟 CDN 缓存，写进契约——否则它看起来像推失败"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-20T17:29:13Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "契约 1.2.0：补上生成侧的单调闸门，给 baseline 解同名，更正一句说过头的话"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-20T17:12:07Z"
-    },
-    {
-      "date": "2026-12-20",
-      "line": "公开镜像通了：换一台机器推，不用给新仓库装钥匙"
     }
   ],
   "research_log_dropped": 0,
