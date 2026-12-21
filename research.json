@@ -1,10 +1,10 @@
 {
   "schema_version": "1.5.0",
-  "generated_at": "2026-12-21T06:12:01Z",
+  "generated_at": "2026-12-21T06:40:04Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797833521,
-    "iso": "2026-12-21T06:12:01Z",
+    "epoch": 1797835204,
+    "iso": "2026-12-21T06:40:04Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -16,7 +16,7 @@
       "freshness": {
         "as_of": "2026-12-21T05:00:00Z",
         "as_of_epoch": 1797829200,
-        "age_hours": 1.2,
+        "age_hours": 1.67,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -32,7 +32,7 @@
       "freshness": {
         "as_of": "2026-12-21T05:00:00Z",
         "as_of_epoch": 1797829200,
-        "age_hours": 1.2,
+        "age_hours": 1.67,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -48,7 +48,7 @@
       "freshness": {
         "as_of": "2026-12-21T00:00:00Z",
         "as_of_epoch": 1797811200,
-        "age_hours": 6.2,
+        "age_hours": 6.67,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -64,7 +64,7 @@
       "freshness": {
         "as_of": "2026-12-21T05:00:00Z",
         "as_of_epoch": 1797829200,
-        "age_hours": 1.2,
+        "age_hours": 1.67,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -80,7 +80,7 @@
       "freshness": {
         "as_of": "2026-12-19T23:00:00Z",
         "as_of_epoch": 1797721200,
-        "age_hours": 31.2,
+        "age_hours": 31.67,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -92,11 +92,11 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 9737,
+      "rows": 9739,
       "freshness": {
-        "as_of": "2026-12-21T06:00:00Z",
-        "as_of_epoch": 1797832800,
-        "age_hours": 0.2,
+        "as_of": "2026-12-21T06:30:00Z",
+        "as_of_epoch": 1797834600,
+        "age_hours": 0.17,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -108,11 +108,11 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8473,
+      "rows": 8475,
       "freshness": {
-        "as_of": "2026-12-21T06:00:00Z",
-        "as_of_epoch": 1797832800,
-        "age_hours": 0.2,
+        "as_of": "2026-12-21T06:30:00Z",
+        "as_of_epoch": 1797834600,
+        "age_hours": 0.17,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -128,7 +128,7 @@
       "freshness": {
         "as_of": "2026-12-20T05:00:00Z",
         "as_of_epoch": 1797742800,
-        "age_hours": 25.2,
+        "age_hours": 25.67,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -144,7 +144,7 @@
       "freshness": {
         "as_of": "2026-12-18T00:00:00Z",
         "as_of_epoch": 1797552000,
-        "age_hours": 78.2,
+        "age_hours": 78.67,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -160,7 +160,7 @@
       "freshness": {
         "as_of": "2026-12-20T00:00:00Z",
         "as_of_epoch": 1797724800,
-        "age_hours": 30.2,
+        "age_hours": 30.67,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -176,7 +176,7 @@
       "freshness": {
         "as_of": "2026-12-21T02:00:00Z",
         "as_of_epoch": 1797818400,
-        "age_hours": 4.2,
+        "age_hours": 4.67,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -188,6 +188,26 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-21",
+      "line": "agent 那个透传进 scope 的反引号 —— 而抓到它的正是副本上测不到的那一格"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "`scope` 只许是短标签：我把方法学塞进了一个会被原样印在屏幕上的口径字段"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "记：全网聚合块那一轮的五条，而最值钱的是「讲得通而错的推断指向一个没坏的东西」"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "展示站数据：2026-12-21T06:12:08Z"
+    },
+    {
+      "date": "2026-12-21",
+      "line": "展示站数据：2026-12-21T06:06:45Z"
+    },
     {
       "date": "2026-12-21",
       "line": "`write_all` 的第二个调用方 —— 而我 grep 的是一个文件，规矩写的是「一律全仓库、一律 AST」"
@@ -327,30 +347,10 @@
     {
       "date": "2026-12-21",
       "line": "展示站数据：2026-12-20T18:20:59Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "契约 1.4.0：示例图的缺口按位置给（`gaps[]`），而它当前恒为空是量出来的"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-20T18:12:08Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-20T17:55:15Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "契约 1.3.0：逐笔与三张示例图跟 feed 走（展示站那一页的数据职责搬过来）"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "费率档位：两个假设描述不了同一个账号，而保守那一侧让 carry 不过闸门"
     }
   ],
   "research_log_dropped": 0,
-  "research_log_merges": 10,
+  "research_log_merges": 9,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {
     "id": "Q29",
