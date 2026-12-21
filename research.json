@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-21T19:12:01Z",
+  "generated_at": "2026-12-21T20:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797880321,
-    "iso": "2026-12-21T19:12:01Z",
+    "epoch": 1797883921,
+    "iso": "2026-12-21T20:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -22,7 +22,7 @@
       "freshness": {
         "as_of": "2026-12-21T17:19:00Z",
         "as_of_epoch": 1797873540,
-        "age_hours": 1.88,
+        "age_hours": 2.88,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -38,7 +38,7 @@
       "freshness": {
         "as_of": "2026-12-21T17:20:00Z",
         "as_of_epoch": 1797873600,
-        "age_hours": 1.87,
+        "age_hours": 2.87,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -54,7 +54,7 @@
       "freshness": {
         "as_of": "2026-12-21T16:00:00Z",
         "as_of_epoch": 1797868800,
-        "age_hours": 3.2,
+        "age_hours": 4.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -70,7 +70,7 @@
       "freshness": {
         "as_of": "2026-12-21T17:00:00Z",
         "as_of_epoch": 1797872400,
-        "age_hours": 2.2,
+        "age_hours": 3.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -86,7 +86,7 @@
       "freshness": {
         "as_of": "2026-12-20T23:00:00Z",
         "as_of_epoch": 1797807600,
-        "age_hours": 20.2,
+        "age_hours": 21.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -98,10 +98,10 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 9788,
+      "rows": 9792,
       "freshness": {
-        "as_of": "2026-12-21T19:00:00Z",
-        "as_of_epoch": 1797879600,
+        "as_of": "2026-12-21T20:00:00Z",
+        "as_of_epoch": 1797883200,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -114,10 +114,10 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8524,
+      "rows": 8528,
       "freshness": {
-        "as_of": "2026-12-21T19:00:00Z",
-        "as_of_epoch": 1797879600,
+        "as_of": "2026-12-21T20:00:00Z",
+        "as_of_epoch": 1797883200,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -134,7 +134,7 @@
       "freshness": {
         "as_of": "2026-12-21T14:30:00Z",
         "as_of_epoch": 1797863400,
-        "age_hours": 4.7,
+        "age_hours": 5.7,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -150,7 +150,7 @@
       "freshness": {
         "as_of": "2026-12-18T00:00:00Z",
         "as_of_epoch": 1797552000,
-        "age_hours": 91.2,
+        "age_hours": 92.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -166,7 +166,7 @@
       "freshness": {
         "as_of": "2026-12-20T00:00:00Z",
         "as_of_epoch": 1797724800,
-        "age_hours": 43.2,
+        "age_hours": 44.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -182,7 +182,7 @@
       "freshness": {
         "as_of": "2026-12-21T02:00:00Z",
         "as_of_epoch": 1797818400,
-        "age_hours": 17.2,
+        "age_hours": 18.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -194,6 +194,22 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-22",
+      "line": "资金费率补「OI 加权全市场合计」这个口径标注——两位读者相隔五周做了同一个误读"
+    },
+    {
+      "date": "2026-12-22",
+      "line": "Readouts snapshot 2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "line": "展示站数据：2026-12-21T19:12:15Z"
+    },
+    {
+      "date": "2026-12-22",
+      "line": "展示站数据：2026-12-21T18:12:08Z"
+    },
     {
       "date": "2026-12-22",
       "line": "Readouts snapshot 2026-12-22"
@@ -337,22 +353,6 @@
     {
       "date": "2026-12-21",
       "line": "「我量的不是我以为在量的那件事」第六个成员：替换的依赖根本没到达被测对象"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "记：短标签字段不许装论证，以及两道 fail-closed 叠出一个测不到的格子"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-21T06:40:10Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "agent 那个透传进 scope 的反引号 —— 而抓到它的正是副本上测不到的那一格"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "`scope` 只许是短标签：我把方法学塞进了一个会被原样印在屏幕上的口径字段"
     }
   ],
   "research_log_dropped": 0,
