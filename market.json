@@ -1,10 +1,10 @@
 {
   "schema_version": "1.4.2",
-  "generated_at": "2026-12-20T23:12:01Z",
+  "generated_at": "2026-12-21T00:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797808321,
-    "iso": "2026-12-20T23:12:01Z",
+    "epoch": 1797811921,
+    "iso": "2026-12-21T00:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -14,7 +14,7 @@
     "freshness": {
       "as_of": "2026-12-20T00:00:00Z",
       "as_of_epoch": 1797724800,
-      "age_hours": 23.2,
+      "age_hours": 24.2,
       "is_stale": false,
       "tolerance_hours": 132.0,
       "baseline_mode": "now",
@@ -87,30 +87,30 @@
     "source": "盯盘快照（15 分钟一格）+ 盘口聚合快照",
     "cvd": {
       "unit": "占同窗成交额 %（正 = 主动买占优）",
-      "perp_1h": -8.21,
-      "perp_24h": -3.201,
-      "spot_1h": -31.169,
-      "spot_24h": 1.075,
+      "perp_1h": 14.171,
+      "perp_24h": -2.309,
+      "spot_1h": -0.198,
+      "spot_24h": 1.195,
       "note": "绝对美元口径两侧不可比，故不作为主字段导出"
     },
     "funding": {
-      "rate_pct_per_8h": -0.001559,
-      "annualized_pct": -1.707,
-      "change_24h_pp": -0.5498,
-      "source_unit_note": "库里存的是分数，此处已换算成 %。**带周期的量必须连区间读**：-0.001559% 是**每 8 小时**的，年化是旁边那个字段。本仓库为这件事付过代价——同一个字段在两个数据源里一个是分数一个是百分数，错了 100 倍并已发到公开渠道六次。"
+      "rate_pct_per_8h": 0.005012,
+      "annualized_pct": 5.488,
+      "change_24h_pp": -0.4988,
+      "source_unit_note": "库里存的是分数，此处已换算成 %。**带周期的量必须连区间读**：0.005012% 是**每 8 小时**的，年化是旁边那个字段。本仓库为这件事付过代价——同一个字段在两个数据源里一个是分数一个是百分数，错了 100 倍并已发到公开渠道六次。"
     },
     "open_interest": {
-      "btc": 111013.634,
-      "usd_notional": 5120603780.52,
-      "change_1h_pct": -0.4166,
-      "change_24h_pct": -2.9569,
+      "btc": 111423.821,
+      "usd_notional": 5167680824.63,
+      "change_1h_pct": 0.3695,
+      "change_24h_pct": -2.3566,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
       "unit_note": "`btc` 是原始读数（基础币数量）；`usd_notional` = btc × 同一行的 price，是**单位换算不是估算**。网站要显示美元请用 usd_notional，别拿 btc 当美元。"
     },
     "depth": {
-      "bid_usd": 37921071.57,
-      "ask_usd": 29887737.33,
-      "delta_usd": 8033334.24,
+      "bid_usd": 47207173.05,
+      "ask_usd": 52419060.34,
+      "delta_usd": -5211887.3,
       "interval": "4h",
       "range_pct": 1,
       "market": "spot",
@@ -122,11 +122,11 @@
         "Kraken",
         "Bitfinex"
       ],
-      "imbalance": "bid_dominant",
-      "as_of": "2026-12-20T23:11:08Z",
+      "imbalance": "ask_dominant",
+      "as_of": "2026-12-21T00:11:37Z",
       "freshness": {
-        "as_of": "2026-12-20T23:11:08Z",
-        "as_of_epoch": 1797808268,
+        "as_of": "2026-12-21T00:11:37Z",
+        "as_of_epoch": 1797811897,
         "age_hours": 0.01,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -136,17 +136,17 @@
       "note": "interval 是**实际取到**的粒度，不是请求的那个——网站请按这个字段标注，别写死 1h。"
     },
     "freshness": {
-      "as_of": "2026-12-20T23:00:00Z",
-      "as_of_epoch": 1797807600,
+      "as_of": "2026-12-21T00:00:00Z",
+      "as_of_epoch": 1797811200,
       "age_hours": 0.2,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "as_of": "2026-12-20T23:00:00Z",
-    "price_usd": 46125.9,
-    "basis_pct": -0.038,
-    "regime": "violent"
+    "as_of": "2026-12-21T00:00:00Z",
+    "price_usd": 46378.6,
+    "basis_pct": -0.0525,
+    "regime": "active"
   }
 }
