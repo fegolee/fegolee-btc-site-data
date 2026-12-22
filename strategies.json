@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-22T11:12:01Z",
+  "generated_at": "2026-12-22T12:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797937921,
-    "iso": "2026-12-22T11:12:01Z",
+    "epoch": 1797941521,
+    "iso": "2026-12-22T12:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -24,7 +24,7 @@
     "freshness": {
       "as_of": "2026-12-22T03:00:00Z",
       "as_of_epoch": 1797908400,
-      "age_hours": 8.2,
+      "age_hours": 9.2,
       "is_stale": false,
       "tolerance_hours": 48.0,
       "baseline_mode": "now",
@@ -1264,8 +1264,50 @@
             "t": 1797915600,
             "o": 45600.9,
             "h": 45634.5,
-            "l": 44735.8,
-            "c": 44960.7
+            "l": 44680.0,
+            "c": 44783.1
+          },
+          {
+            "t": 1797919200,
+            "o": 44783.1,
+            "h": 44980.0,
+            "l": 44610.0,
+            "c": 44832.7
+          },
+          {
+            "t": 1797922800,
+            "o": 44832.7,
+            "h": 44969.0,
+            "l": 44700.6,
+            "c": 44933.0
+          },
+          {
+            "t": 1797926400,
+            "o": 44933.0,
+            "h": 45616.0,
+            "l": 44813.9,
+            "c": 45519.9
+          },
+          {
+            "t": 1797930000,
+            "o": 45519.9,
+            "h": 45664.0,
+            "l": 45275.9,
+            "c": 45366.0
+          },
+          {
+            "t": 1797933600,
+            "o": 45366.0,
+            "h": 45756.8,
+            "l": 45275.1,
+            "c": 45593.4
+          },
+          {
+            "t": 1797937200,
+            "o": 45593.4,
+            "h": 45643.0,
+            "l": 45421.0,
+            "c": 45438.7
           }
         ],
         "gaps": []
@@ -1695,9 +1737,9 @@
     "label": "实测为正，闸门未开",
     "source": "资金费结算序列（8 小时一期）",
     "freshness": {
-      "as_of": "2026-12-22T00:00:00Z",
-      "as_of_epoch": 1797897600,
-      "age_hours": 11.2,
+      "as_of": "2026-12-22T08:00:00Z",
+      "as_of_epoch": 1797926400,
+      "age_hours": 4.2,
       "is_stale": false,
       "tolerance_hours": 14.0,
       "baseline_mode": "now",
@@ -1707,33 +1749,33 @@
     "windows": [
       {
         "window": "全历史",
-        "periods": 4354,
-        "cumulative_pct": 28.241,
+        "periods": 4355,
+        "cumulative_pct": 28.244,
         "annualized_pct": 7.102
       },
       {
         "window": "365 天",
         "periods": 1096,
-        "cumulative_pct": 3.467,
-        "annualized_pct": 3.464
+        "cumulative_pct": 3.466,
+        "annualized_pct": 3.463
       },
       {
         "window": "180 天",
         "periods": 541,
-        "cumulative_pct": 2.81,
-        "annualized_pct": 5.688
+        "cumulative_pct": 2.815,
+        "annualized_pct": 5.697
       },
       {
         "window": "90 天",
         "periods": 271,
-        "cumulative_pct": 1.153,
-        "annualized_pct": 4.658
+        "cumulative_pct": 1.155,
+        "annualized_pct": 4.667
       },
       {
         "window": "30 天",
         "periods": 91,
-        "cumulative_pct": 0.325,
-        "annualized_pct": 3.908
+        "cumulative_pct": 0.331,
+        "annualized_pct": 3.979
       }
     ],
     "note": "名义口径。每 1 元名义要约 1.655 元本金（现货与合约是两个独立钱包，现货腿不给永续腿做保证金），所以按**本金**口径要再除以 1.655。与杠杆无关的收益/回撤比两个口径相同。"
