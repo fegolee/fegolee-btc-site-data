@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-22T05:12:01Z",
+  "generated_at": "2026-12-22T06:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1797916321,
-    "iso": "2026-12-22T05:12:01Z",
+    "epoch": 1797919921,
+    "iso": "2026-12-22T06:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -18,11 +18,11 @@
     {
       "key": "flow_1m",
       "group": "orderflow",
-      "rows": 2089409,
+      "rows": 2089780,
       "freshness": {
-        "as_of": "2026-12-21T23:28:00Z",
-        "as_of_epoch": 1797895680,
-        "age_hours": 5.73,
+        "as_of": "2026-12-22T05:39:00Z",
+        "as_of_epoch": 1797917940,
+        "age_hours": 0.55,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -34,11 +34,11 @@
     {
       "key": "metrics_5m",
       "group": "orderflow",
-      "rows": 417746,
+      "rows": 417821,
       "freshness": {
-        "as_of": "2026-12-21T23:25:00Z",
-        "as_of_epoch": 1797895500,
-        "age_hours": 5.78,
+        "as_of": "2026-12-22T05:40:00Z",
+        "as_of_epoch": 1797918000,
+        "age_hours": 0.53,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -50,11 +50,11 @@
     {
       "key": "funding",
       "group": "orderflow",
-      "rows": 4353,
+      "rows": 4354,
       "freshness": {
-        "as_of": "2026-12-21T16:00:00Z",
-        "as_of_epoch": 1797868800,
-        "age_hours": 13.2,
+        "as_of": "2026-12-22T00:00:00Z",
+        "as_of_epoch": 1797897600,
+        "age_hours": 6.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -66,11 +66,11 @@
     {
       "key": "dvol_1h",
       "group": "orderflow",
-      "rows": 35574,
+      "rows": 35580,
       "freshness": {
-        "as_of": "2026-12-21T23:00:00Z",
-        "as_of_epoch": 1797894000,
-        "age_hours": 6.2,
+        "as_of": "2026-12-22T05:00:00Z",
+        "as_of_epoch": 1797915600,
+        "age_hours": 1.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -86,7 +86,7 @@
       "freshness": {
         "as_of": "2026-12-20T23:00:00Z",
         "as_of_epoch": 1797807600,
-        "age_hours": 30.2,
+        "age_hours": 31.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -98,10 +98,10 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 9827,
+      "rows": 9831,
       "freshness": {
-        "as_of": "2026-12-22T05:00:00Z",
-        "as_of_epoch": 1797915600,
+        "as_of": "2026-12-22T06:00:00Z",
+        "as_of_epoch": 1797919200,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -114,10 +114,10 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8563,
+      "rows": 8567,
       "freshness": {
-        "as_of": "2026-12-22T05:00:00Z",
-        "as_of_epoch": 1797915600,
+        "as_of": "2026-12-22T06:00:00Z",
+        "as_of_epoch": 1797919200,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -130,11 +130,11 @@
     {
       "key": "macro_1d",
       "group": "macro",
-      "rows": 15548,
+      "rows": 15550,
       "freshness": {
-        "as_of": "2026-12-21T14:30:00Z",
-        "as_of_epoch": 1797863400,
-        "age_hours": 14.7,
+        "as_of": "2026-12-22T05:00:00Z",
+        "as_of_epoch": 1797915600,
+        "age_hours": 1.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -150,7 +150,7 @@
       "freshness": {
         "as_of": "2026-12-21T00:00:00Z",
         "as_of_epoch": 1797811200,
-        "age_hours": 29.2,
+        "age_hours": 30.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -162,11 +162,11 @@
     {
       "key": "stablecoin_1d",
       "group": "macro",
-      "rows": 11138,
+      "rows": 11142,
       "freshness": {
-        "as_of": "2026-12-20T00:00:00Z",
-        "as_of_epoch": 1797724800,
-        "age_hours": 53.2,
+        "as_of": "2026-12-21T00:00:00Z",
+        "as_of_epoch": 1797811200,
+        "age_hours": 30.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -178,11 +178,11 @@
     {
       "key": "exch_balance_1d",
       "group": "macro",
-      "rows": 15611,
+      "rows": 15632,
       "freshness": {
-        "as_of": "2026-12-21T02:00:00Z",
-        "as_of_epoch": 1797818400,
-        "age_hours": 27.2,
+        "as_of": "2026-12-22T02:00:00Z",
+        "as_of_epoch": 1797904800,
+        "age_hours": 4.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -194,6 +194,22 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-22",
+      "line": "Readouts snapshot 2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "line": "场所口径补上中间那一步；CLAUDE.md 记两条量法"
+    },
+    {
+      "date": "2026-12-22",
+      "line": "展示站数据：2026-12-22T05:12:08Z"
+    },
+    {
+      "date": "2026-12-22",
+      "line": "展示站数据：2026-12-22T04:12:08Z"
+    },
     {
       "date": "2026-12-22",
       "line": "Readouts snapshot 2026-12-22"
@@ -337,26 +353,10 @@
     {
       "date": "2026-12-21",
       "line": "展示站数据：2026-12-21T10:12:07Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "Readouts snapshot 2026-12-21"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-21T09:12:07Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-21T08:12:08Z"
-    },
-    {
-      "date": "2026-12-21",
-      "line": "展示站数据：2026-12-21T08:03:20Z"
     }
   ],
   "research_log_dropped": 0,
-  "research_log_merges": 4,
+  "research_log_merges": 5,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {
     "id": "Q29",
