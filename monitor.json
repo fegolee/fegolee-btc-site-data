@@ -1,10 +1,10 @@
 {
   "schema_version": "1.7.0",
-  "generated_at": "2026-12-24T15:12:01Z",
+  "generated_at": "2026-12-24T16:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798125121,
-    "iso": "2026-12-24T15:12:01Z",
+    "epoch": 1798128721,
+    "iso": "2026-12-24T16:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -19,7 +19,7 @@
   "freshness": {
     "as_of": "2026-12-24T05:07:27Z",
     "as_of_epoch": 1798088847,
-    "age_hours": 10.08,
+    "age_hours": 11.08,
     "is_stale": false,
     "tolerance_hours": 30.0,
     "baseline_mode": "now",
