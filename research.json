@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-24T16:12:01Z",
+  "generated_at": "2026-12-24T17:12:02Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798128721,
-    "iso": "2026-12-24T16:12:01Z",
+    "epoch": 1798132322,
+    "iso": "2026-12-24T17:12:02Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -22,7 +22,7 @@
       "freshness": {
         "as_of": "2026-12-24T13:08:00Z",
         "as_of_epoch": 1798117680,
-        "age_hours": 3.07,
+        "age_hours": 4.07,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -38,7 +38,7 @@
       "freshness": {
         "as_of": "2026-12-24T13:05:00Z",
         "as_of_epoch": 1798117500,
-        "age_hours": 3.12,
+        "age_hours": 4.12,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -54,7 +54,7 @@
       "freshness": {
         "as_of": "2026-12-24T08:00:00Z",
         "as_of_epoch": 1798099200,
-        "age_hours": 8.2,
+        "age_hours": 9.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -70,7 +70,7 @@
       "freshness": {
         "as_of": "2026-12-24T13:00:00Z",
         "as_of_epoch": 1798117200,
-        "age_hours": 3.2,
+        "age_hours": 4.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -86,7 +86,7 @@
       "freshness": {
         "as_of": "2026-12-23T23:00:00Z",
         "as_of_epoch": 1798066800,
-        "age_hours": 17.2,
+        "age_hours": 18.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -98,11 +98,11 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 10057,
+      "rows": 10061,
       "freshness": {
-        "as_of": "2026-12-24T15:45:00Z",
-        "as_of_epoch": 1798127100,
-        "age_hours": 0.45,
+        "as_of": "2026-12-24T17:00:00Z",
+        "as_of_epoch": 1798131600,
+        "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -114,11 +114,11 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8792,
+      "rows": 8796,
       "freshness": {
-        "as_of": "2026-12-24T15:45:00Z",
-        "as_of_epoch": 1798127100,
-        "age_hours": 0.45,
+        "as_of": "2026-12-24T17:00:00Z",
+        "as_of_epoch": 1798131600,
+        "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
         "baseline_mode": "now",
@@ -134,7 +134,7 @@
       "freshness": {
         "as_of": "2026-12-24T12:59:04Z",
         "as_of_epoch": 1798117144,
-        "age_hours": 3.22,
+        "age_hours": 4.22,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -150,7 +150,7 @@
       "freshness": {
         "as_of": "2026-12-23T00:00:00Z",
         "as_of_epoch": 1797984000,
-        "age_hours": 40.2,
+        "age_hours": 41.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -166,7 +166,7 @@
       "freshness": {
         "as_of": "2026-12-23T00:00:00Z",
         "as_of_epoch": 1797984000,
-        "age_hours": 40.2,
+        "age_hours": 41.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -182,7 +182,7 @@
       "freshness": {
         "as_of": "2026-12-24T02:00:00Z",
         "as_of_epoch": 1798077600,
-        "age_hours": 14.2,
+        "age_hours": 15.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -195,8 +195,40 @@
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
     {
+      "date": "2026-12-25",
+      "line": "三个策略合在一个 1,000U 账户怎么分：顺势七成、每笔做空 3%，等两个做空过了模拟盘再用"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "大规模爆仓之后反着做：已裁，关掉（反弹多半是真的，但能照做的下法不赚钱）"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "预注册：急跌后买搬到没看过的 2020–2021（第 41 槽，1 个统计量），闸门已过，还没看盈亏"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "预注册：大规模爆仓之后反着做（第 40 槽，4 个统计量），闸门已过，还没看盈亏"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "下架公告后做空：没过门槛但没看过的 30 次也赚，进模拟盘往前记；趋势规则搬到股票商品没过，不加"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "展示站数据：2026-12-24T16:12:08Z"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "预注册：别家交易所下架公告后做空（第 38 槽，1 个统计量），闸门已过，还没看盈亏"
+    },
+    {
       "date": "2026-12-24",
       "line": "Readouts snapshot 2026-12-24"
+    },
+    {
+      "date": "2026-12-24",
+      "line": "预注册：下架公告后做空（第 36 槽）、趋势规则搬到股票商品（第 37 槽），闸门已过，还没看盈亏"
     },
     {
       "date": "2026-12-24",
@@ -321,42 +353,10 @@
     {
       "date": "2026-12-24",
       "line": "Readouts snapshot 2026-12-24"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "展示站数据：2026-12-24T03:12:07Z"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "展示站数据：2026-12-24T02:12:08Z"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "Readouts snapshot 2026-12-24"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "展示站数据：2026-12-24T01:12:09Z"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "展示站数据：2026-12-24T00:12:08Z"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "Readouts snapshot 2026-12-24"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "展示站数据：2026-12-23T23:12:09Z"
-    },
-    {
-      "date": "2026-12-24",
-      "line": "展示站数据：2026-12-23T22:12:09Z"
     }
   ],
   "research_log_dropped": 0,
-  "research_log_merges": 2,
+  "research_log_merges": 3,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {
     "id": "Q29",
