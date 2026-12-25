@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-25T18:12:02Z",
+  "generated_at": "2026-12-25T19:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798222322,
-    "iso": "2026-12-25T18:12:02Z",
+    "epoch": 1798225921,
+    "iso": "2026-12-25T19:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -22,7 +22,7 @@
       "freshness": {
         "as_of": "2026-12-25T13:47:00Z",
         "as_of_epoch": 1798206420,
-        "age_hours": 4.42,
+        "age_hours": 5.42,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -38,7 +38,7 @@
       "freshness": {
         "as_of": "2026-12-25T13:45:00Z",
         "as_of_epoch": 1798206300,
-        "age_hours": 4.45,
+        "age_hours": 5.45,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -54,7 +54,7 @@
       "freshness": {
         "as_of": "2026-12-25T08:00:00Z",
         "as_of_epoch": 1798185600,
-        "age_hours": 10.2,
+        "age_hours": 11.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -70,7 +70,7 @@
       "freshness": {
         "as_of": "2026-12-25T13:00:00Z",
         "as_of_epoch": 1798203600,
-        "age_hours": 5.2,
+        "age_hours": 6.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -86,7 +86,7 @@
       "freshness": {
         "as_of": "2026-12-24T23:00:00Z",
         "as_of_epoch": 1798153200,
-        "age_hours": 19.2,
+        "age_hours": 20.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -98,10 +98,10 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 10159,
+      "rows": 10163,
       "freshness": {
-        "as_of": "2026-12-25T18:00:00Z",
-        "as_of_epoch": 1798221600,
+        "as_of": "2026-12-25T19:00:00Z",
+        "as_of_epoch": 1798225200,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -114,10 +114,10 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8894,
+      "rows": 8898,
       "freshness": {
-        "as_of": "2026-12-25T18:00:00Z",
-        "as_of_epoch": 1798221600,
+        "as_of": "2026-12-25T19:00:00Z",
+        "as_of_epoch": 1798225200,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -134,7 +134,7 @@
       "freshness": {
         "as_of": "2026-12-24T15:30:00Z",
         "as_of_epoch": 1798126200,
-        "age_hours": 26.7,
+        "age_hours": 27.7,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -150,7 +150,7 @@
       "freshness": {
         "as_of": "2026-12-24T00:00:00Z",
         "as_of_epoch": 1798070400,
-        "age_hours": 42.2,
+        "age_hours": 43.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -166,7 +166,7 @@
       "freshness": {
         "as_of": "2026-12-24T00:00:00Z",
         "as_of_epoch": 1798070400,
-        "age_hours": 42.2,
+        "age_hours": 43.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -182,7 +182,7 @@
       "freshness": {
         "as_of": "2026-12-25T02:00:00Z",
         "as_of_epoch": 1798164000,
-        "age_hours": 16.2,
+        "age_hours": 17.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
