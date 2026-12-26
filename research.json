@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-26T10:12:01Z",
+  "generated_at": "2026-12-26T11:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798279921,
-    "iso": "2026-12-26T10:12:01Z",
+    "epoch": 1798283521,
+    "iso": "2026-12-26T11:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -22,7 +22,7 @@
       "freshness": {
         "as_of": "2026-12-26T08:17:00Z",
         "as_of_epoch": 1798273020,
-        "age_hours": 1.92,
+        "age_hours": 2.92,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -38,7 +38,7 @@
       "freshness": {
         "as_of": "2026-12-26T08:15:00Z",
         "as_of_epoch": 1798272900,
-        "age_hours": 1.95,
+        "age_hours": 2.95,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -54,7 +54,7 @@
       "freshness": {
         "as_of": "2026-12-26T08:00:00Z",
         "as_of_epoch": 1798272000,
-        "age_hours": 2.2,
+        "age_hours": 3.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -70,7 +70,7 @@
       "freshness": {
         "as_of": "2026-12-26T08:00:00Z",
         "as_of_epoch": 1798272000,
-        "age_hours": 2.2,
+        "age_hours": 3.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -86,7 +86,7 @@
       "freshness": {
         "as_of": "2026-12-25T23:00:00Z",
         "as_of_epoch": 1798239600,
-        "age_hours": 11.2,
+        "age_hours": 12.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -98,10 +98,10 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 10221,
+      "rows": 10225,
       "freshness": {
-        "as_of": "2026-12-26T10:00:00Z",
-        "as_of_epoch": 1798279200,
+        "as_of": "2026-12-26T11:00:00Z",
+        "as_of_epoch": 1798282800,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -114,10 +114,10 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 8956,
+      "rows": 8960,
       "freshness": {
-        "as_of": "2026-12-26T10:00:00Z",
-        "as_of_epoch": 1798279200,
+        "as_of": "2026-12-26T11:00:00Z",
+        "as_of_epoch": 1798282800,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -134,7 +134,7 @@
       "freshness": {
         "as_of": "2026-12-24T15:30:00Z",
         "as_of_epoch": 1798126200,
-        "age_hours": 42.7,
+        "age_hours": 43.7,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -150,7 +150,7 @@
       "freshness": {
         "as_of": "2026-12-24T00:00:00Z",
         "as_of_epoch": 1798070400,
-        "age_hours": 58.2,
+        "age_hours": 59.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -166,7 +166,7 @@
       "freshness": {
         "as_of": "2026-12-25T00:00:00Z",
         "as_of_epoch": 1798156800,
-        "age_hours": 34.2,
+        "age_hours": 35.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -182,7 +182,7 @@
       "freshness": {
         "as_of": "2026-12-26T02:00:00Z",
         "as_of_epoch": 1798250400,
-        "age_hours": 8.2,
+        "age_hours": 9.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -194,6 +194,38 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2026-12-26",
+      "line": "第 60 槽裁决：商品周末休市反着做，三个都触发否决，关掉"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "第 60 槽规格冻结：黄金原油等商品周末休市反着做（结果一个都没看）"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "韩国合约休市反着做过门槛（第 56 槽），港股 A 股进模拟盘（第 58 槽），两条的记录器（第 59 槽）"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "记下那条公开更正（2136768817988784505）"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "第 56 槽韩国那条过门槛（挑刺脚本一起）、第 57 槽关掉；第 58 槽港股换公平价，规格冻结"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "第 56、57 槽规格冻结：韩国香港合约休市反着做、同一家公司两个合约的价差（结果一个都没看）"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "展示站数据：2026-12-26T10:12:08Z"
+    },
+    {
+      "date": "2026-12-26",
+      "line": "清算主导簇：那句口径说明每一项都有两种读法，公开帖读错了三处"
+    },
     {
       "date": "2026-12-26",
       "line": "Readouts snapshot 2026-12-26"
@@ -321,42 +353,10 @@
     {
       "date": "2026-12-25",
       "line": "Readouts snapshot 2026-12-25"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "展示站数据：2026-12-25T13:12:09Z"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "展示站数据：2026-12-25T12:12:08Z"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "Readouts snapshot 2026-12-25"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "53 槽裁决（没过）；登记第 54 槽：美股合约周末被推歪之后反着做，还没看盈亏"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "51、52 槽裁决（都没过）；登记第 53 槽：杠杆 ETF 收盘调仓搬到美股，还没看盈亏"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "登记第 51、52 槽：杠杆 ETF 收盘调仓、现货 ETF 申赎，都还没看盈亏"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "49、50 槽裁决：Upbit 注意标签和项目被盗之后做空都不加；CLAUDE.md 记下这一轮"
-    },
-    {
-      "date": "2026-12-25",
-      "line": "46–48 槽裁决：都不改实盘；登记 49、50 槽（Upbit 注意标签、项目被盗之后做空）"
     }
   ],
   "research_log_dropped": 0,
-  "research_log_merges": 2,
+  "research_log_merges": 3,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {
     "id": "Q29",
