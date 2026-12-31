@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-30T23:12:02Z",
+  "generated_at": "2026-12-31T00:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798672322,
-    "iso": "2026-12-30T23:12:02Z",
+    "epoch": 1798675921,
+    "iso": "2026-12-31T00:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -20,22 +20,22 @@
     "freshness": {
       "as_of": "2026-12-30T00:00:00Z",
       "as_of_epoch": 1798588800,
-      "age_hours": 23.2,
+      "age_hours": 24.2,
       "is_stale": false,
       "tolerance_hours": 132.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "btc_usd": 48692.4,
-    "dxy": 106.99,
+    "btc_usd": 49800.0,
+    "dxy": 106.981,
     "dxy_pct_10y": 95.4,
-    "gold_usd": 3543.7,
-    "gold_pct_10y": 87.2,
-    "btc_gold_oz": 13.74,
-    "curve_10y_3m_pp": 0.749,
-    "ust3m_pp": 4.313,
+    "gold_usd": 3534.5,
+    "gold_pct_10y": 87.1,
+    "btc_gold_oz": 14.09,
+    "curve_10y_3m_pp": 0.753,
+    "ust3m_pp": 4.303,
     "ust3m_pct_10y": 81.1,
-    "ust10_pp": 5.062,
+    "ust10_pp": 5.056,
     "stablecoin_total_busd": null,
     "units": {
       "btc_usd": "USD",
@@ -76,9 +76,9 @@
       }
     },
     "readings": {
-      "dxy_20d": 1.2492,
-      "curve": 0.749,
-      "rate3m_60d": 0.34,
+      "dxy_20d": 1.2407,
+      "curve": 0.753,
+      "rate3m_60d": 0.33,
       "stable_30d": null
     },
     "readings_units": {
@@ -93,41 +93,41 @@
     "source": "盯盘快照（15 分钟一格）+ 盘口聚合快照",
     "cvd": {
       "unit": "占同窗成交额 %（正 = 主动买占优）",
-      "perp_1h": 15.603,
-      "perp_24h": 2.242,
-      "spot_1h": 16.013,
-      "spot_24h": 1.088,
+      "perp_1h": 1.601,
+      "perp_24h": 2.279,
+      "spot_1h": 32.647,
+      "spot_24h": 4.005,
       "note": "绝对美元口径两侧不可比，故不作为主字段导出"
     },
     "funding": {
-      "rate_pct_per_8h": 0.009691,
-      "annualized_pct": 10.612,
-      "change_24h_pp": 0.1583,
+      "rate_pct_per_8h": 0.006369,
+      "annualized_pct": 6.974,
+      "change_24h_pp": 0.0283,
       "scope": "单一交易所（币安 BTCUSDT 永续），不是聚合",
-      "source_unit_note": "库里存的是分数，此处已换算成 %。**带周期的量必须连区间读**：0.009691% 是**每 8 小时**的，年化是旁边那个字段。本仓库为这件事付过代价——同一个字段在两个数据源里一个是分数一个是百分数，错了 100 倍并已发到公开渠道六次。"
+      "source_unit_note": "库里存的是分数，此处已换算成 %。**带周期的量必须连区间读**：0.006369% 是**每 8 小时**的，年化是旁边那个字段。本仓库为这件事付过代价——同一个字段在两个数据源里一个是分数一个是百分数，错了 100 倍并已发到公开渠道六次。"
     },
     "open_interest": {
-      "btc": 117599.722,
-      "usd_notional": 5856489675.54,
-      "change_1h_pct": 0.4856,
-      "change_24h_pct": -1.5968,
+      "btc": 119021.127,
+      "usd_notional": 5947450009.85,
+      "change_1h_pct": 1.2087,
+      "change_24h_pct": -0.52,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
       "unit_note": "`btc` 是原始读数（基础币数量）；`usd_notional` = btc × 同一行的 price，是**单位换算不是估算**。网站要显示美元请用 usd_notional，别拿 btc 当美元。"
     },
     "depth": null,
     "freshness": {
-      "as_of": "2026-12-30T23:00:00Z",
-      "as_of_epoch": 1798671600,
+      "as_of": "2026-12-31T00:00:00Z",
+      "as_of_epoch": 1798675200,
       "age_hours": 0.2,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "as_of": "2026-12-30T23:00:00Z",
-    "price_usd": 49800.2,
-    "basis_pct": -0.0337,
-    "regime": "violent",
+    "as_of": "2026-12-31T00:00:00Z",
+    "price_usd": 49969.7,
+    "basis_pct": -0.0416,
+    "regime": "active",
     "depth_note": "数据已撤下：等数据商确认能不能公开转发。这里的空值是「不发布」，不是取数失败，也不是 0。"
   },
   "aggregate": {
@@ -138,8 +138,8 @@
     "liquidation_24h": null,
     "single_exchange": {
       "long_short": {
-        "long_pct": 62.76,
-        "short_pct": 37.24,
+        "long_pct": 59.29,
+        "short_pct": 40.71,
         "bias": "long_heavy",
         "basis": "人数多空比（账户数占比，非持仓量占比）",
         "source": "binance",
@@ -148,10 +148,10 @@
         "note": "**不是全网。** 网站若要显示它，必须按 `basis` 与 `scope` 如实标注（例如「币安人数多空比」），不许写成「全网多空比例」。"
       }
     },
-    "as_of": "2026-12-30T23:08:59Z",
+    "as_of": "2026-12-31T00:09:15Z",
     "freshness": {
-      "as_of": "2026-12-30T23:08:59Z",
-      "as_of_epoch": 1798672139,
+      "as_of": "2026-12-31T00:09:15Z",
+      "as_of_epoch": 1798675755,
       "age_hours": 0.05,
       "is_stale": false,
       "tolerance_hours": 2.0,
