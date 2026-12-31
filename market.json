@@ -6,32 +6,32 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-31T05:12:01Z",
+  "generated_at": "2026-12-31T06:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798693921,
-    "iso": "2026-12-31T05:12:01Z",
+    "epoch": 1798697521,
+    "iso": "2026-12-31T06:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
   "macro": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "source": "日线底料（美元指数 / 黄金 / 美债）+ BTC 日线",
     "freshness": {
-      "as_of": "2026-12-30T00:00:00Z",
-      "as_of_epoch": 1798588800,
-      "age_hours": 29.2,
+      "as_of": "2026-12-31T00:00:00Z",
+      "as_of_epoch": 1798675200,
+      "age_hours": 6.2,
       "is_stale": false,
       "tolerance_hours": 132.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "btc_usd": 49800.0,
-    "dxy": 106.981,
-    "dxy_pct_10y": 95.4,
-    "gold_usd": 3534.5,
-    "gold_pct_10y": 87.1,
-    "btc_gold_oz": 14.09,
+    "btc_usd": 51184.2,
+    "dxy": 107.01,
+    "dxy_pct_10y": 95.5,
+    "gold_usd": 3588.0,
+    "gold_pct_10y": 87.2,
+    "btc_gold_oz": 14.27,
     "curve_10y_3m_pp": 0.753,
     "ust3m_pp": 4.303,
     "ust3m_pct_10y": 81.1,
@@ -49,7 +49,7 @@
     }
   },
   "regime_flags": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "source": "宏观组合判据（计数规则；**切点按用户要求不导出**）",
     "verdict": "可判",
     "missing": null,
@@ -76,7 +76,7 @@
       }
     },
     "readings": {
-      "dxy_20d": 1.2407,
+      "dxy_20d": 1.4217,
       "curve": 0.753,
       "rate3m_60d": 0.33,
       "stable_30d": null
@@ -93,10 +93,10 @@
     "source": "盯盘快照（15 分钟一格）+ 盘口聚合快照",
     "cvd": {
       "unit": "占同窗成交额 %（正 = 主动买占优）",
-      "perp_1h": 6.057,
-      "perp_24h": 4.974,
-      "spot_1h": 1.222,
-      "spot_24h": 5.847,
+      "perp_1h": -2.319,
+      "perp_24h": 3.906,
+      "spot_1h": 11.17,
+      "spot_24h": 6.447,
       "note": "绝对美元口径两侧不可比，故不作为主字段导出"
     },
     "funding": {
@@ -107,26 +107,26 @@
       "source_unit_note": "库里存的是分数，此处已换算成 %。**带周期的量必须连区间读**：0.006369% 是**每 8 小时**的，年化是旁边那个字段。本仓库为这件事付过代价——同一个字段在两个数据源里一个是分数一个是百分数，错了 100 倍并已发到公开渠道六次。"
     },
     "open_interest": {
-      "btc": 121177.311,
-      "usd_notional": 6216929234.47,
-      "change_1h_pct": 0.1918,
-      "change_24h_pct": 0.9931,
+      "btc": 121887.956,
+      "usd_notional": 6260847992.71,
+      "change_1h_pct": 0.5865,
+      "change_24h_pct": 2.1194,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
       "unit_note": "`btc` 是原始读数（基础币数量）；`usd_notional` = btc × 同一行的 price，是**单位换算不是估算**。网站要显示美元请用 usd_notional，别拿 btc 当美元。"
     },
     "depth": null,
     "freshness": {
-      "as_of": "2026-12-31T05:00:00Z",
-      "as_of_epoch": 1798693200,
+      "as_of": "2026-12-31T06:00:00Z",
+      "as_of_epoch": 1798696800,
       "age_hours": 0.2,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "as_of": "2026-12-31T05:00:00Z",
-    "price_usd": 51304.4,
-    "basis_pct": -0.0095,
+    "as_of": "2026-12-31T06:00:00Z",
+    "price_usd": 51365.6,
+    "basis_pct": -0.0349,
     "regime": "active",
     "depth_note": "数据已撤下：等数据商确认能不能公开转发。这里的空值是「不发布」，不是取数失败，也不是 0。"
   },
@@ -138,8 +138,8 @@
     "liquidation_24h": null,
     "single_exchange": {
       "long_short": {
-        "long_pct": 56.87,
-        "short_pct": 43.13,
+        "long_pct": 56.25,
+        "short_pct": 43.75,
         "bias": "long_heavy",
         "basis": "人数多空比（账户数占比，非持仓量占比）",
         "source": "binance",
@@ -148,10 +148,10 @@
         "note": "**不是全网。** 网站若要显示它，必须按 `basis` 与 `scope` 如实标注（例如「币安人数多空比」），不许写成「全网多空比例」。"
       }
     },
-    "as_of": "2026-12-31T05:10:40Z",
+    "as_of": "2026-12-31T06:10:56Z",
     "freshness": {
-      "as_of": "2026-12-31T05:10:40Z",
-      "as_of_epoch": 1798693840,
+      "as_of": "2026-12-31T06:10:56Z",
+      "as_of_epoch": 1798697456,
       "age_hours": 0.02,
       "is_stale": false,
       "tolerance_hours": 2.0,
