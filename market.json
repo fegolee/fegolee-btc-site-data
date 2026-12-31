@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2026-12-31T01:12:01Z",
+  "generated_at": "2026-12-31T02:12:02Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798679521,
-    "iso": "2026-12-31T01:12:01Z",
+    "epoch": 1798683122,
+    "iso": "2026-12-31T02:12:02Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -20,7 +20,7 @@
     "freshness": {
       "as_of": "2026-12-30T00:00:00Z",
       "as_of_epoch": 1798588800,
-      "age_hours": 25.2,
+      "age_hours": 26.2,
       "is_stale": false,
       "tolerance_hours": 132.0,
       "baseline_mode": "now",
@@ -108,7 +108,7 @@
     },
     "open_interest": {
       "btc": 120624.91,
-      "usd_notional": 6207394056.07,
+      "usd_notional": 6134042048.3,
       "change_1h_pct": 1.3475,
       "change_24h_pct": 0.5659,
       "scope": "单一交易所的 BTCUSDT 永续（不是全市场合计）",
@@ -116,17 +116,17 @@
     },
     "depth": null,
     "freshness": {
-      "as_of": "2026-12-31T01:00:00Z",
-      "as_of_epoch": 1798678800,
-      "age_hours": 0.2,
+      "as_of": "2026-12-31T01:45:00Z",
+      "as_of_epoch": 1798681500,
+      "age_hours": 0.45,
       "is_stale": false,
       "tolerance_hours": 2.0,
       "baseline_mode": "now",
       "baseline": "now"
     },
-    "as_of": "2026-12-31T01:00:00Z",
-    "price_usd": 51460.3,
-    "basis_pct": -0.0121,
+    "as_of": "2026-12-31T01:45:00Z",
+    "price_usd": 50852.2,
+    "basis_pct": -0.0054,
     "regime": "violent",
     "depth_note": "数据已撤下：等数据商确认能不能公开转发。这里的空值是「不发布」，不是取数失败，也不是 0。"
   },
@@ -138,8 +138,8 @@
     "liquidation_24h": null,
     "single_exchange": {
       "long_short": {
-        "long_pct": 57.86,
-        "short_pct": 42.14,
+        "long_pct": 58.45,
+        "short_pct": 41.55,
         "bias": "long_heavy",
         "basis": "人数多空比（账户数占比，非持仓量占比）",
         "source": "binance",
@@ -148,10 +148,10 @@
         "note": "**不是全网。** 网站若要显示它，必须按 `basis` 与 `scope` 如实标注（例如「币安人数多空比」），不许写成「全网多空比例」。"
       }
     },
-    "as_of": "2026-12-31T01:09:31Z",
+    "as_of": "2026-12-31T02:09:48Z",
     "freshness": {
-      "as_of": "2026-12-31T01:09:31Z",
-      "as_of_epoch": 1798679371,
+      "as_of": "2026-12-31T02:09:48Z",
+      "as_of_epoch": 1798682988,
       "age_hours": 0.04,
       "is_stale": false,
       "tolerance_hours": 2.0,
