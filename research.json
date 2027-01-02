@@ -6,11 +6,11 @@
     "delivery_floor_hours": 1.5,
     "note": "`produce_minutes` 是**生成侧**的节奏（每小时重写一次）。**投递那一跳不在这里**：它由部署方的定时器决定，我们看不见，所以端到端节奏是「这个数或更慢」。页面要写「多久一轮」请读这个字段，别写死。`delivery_floor_hours` 是我们给 `tolerance_hours` 设的地板，它假设投递那一跳不慢于一小时 —— 那个假设变了请告诉我们。"
   },
-  "generated_at": "2027-01-02T10:12:01Z",
+  "generated_at": "2027-01-02T11:12:01Z",
   "baseline": {
     "mode": "now",
-    "epoch": 1798884721,
-    "iso": "2027-01-02T10:12:01Z",
+    "epoch": 1798888321,
+    "iso": "2027-01-02T11:12:01Z",
     "host_role": "authority",
     "note": "本机即写入方，年龄按当前时刻算"
   },
@@ -22,7 +22,7 @@
       "freshness": {
         "as_of": "2027-01-02T06:55:00Z",
         "as_of_epoch": 1798872900,
-        "age_hours": 3.28,
+        "age_hours": 4.28,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -38,7 +38,7 @@
       "freshness": {
         "as_of": "2027-01-02T06:55:00Z",
         "as_of_epoch": 1798872900,
-        "age_hours": 3.28,
+        "age_hours": 4.28,
         "is_stale": false,
         "tolerance_hours": 8.0,
         "baseline_mode": "now",
@@ -54,7 +54,7 @@
       "freshness": {
         "as_of": "2027-01-02T00:00:00Z",
         "as_of_epoch": 1798848000,
-        "age_hours": 10.2,
+        "age_hours": 11.2,
         "is_stale": false,
         "tolerance_hours": 14.0,
         "baseline_mode": "now",
@@ -70,7 +70,7 @@
       "freshness": {
         "as_of": "2027-01-02T06:00:00Z",
         "as_of_epoch": 1798869600,
-        "age_hours": 4.2,
+        "age_hours": 5.2,
         "is_stale": false,
         "tolerance_hours": 9.0,
         "baseline_mode": "now",
@@ -86,7 +86,7 @@
       "freshness": {
         "as_of": "2027-01-01T23:00:00Z",
         "as_of_epoch": 1798844400,
-        "age_hours": 11.2,
+        "age_hours": 12.2,
         "is_stale": false,
         "tolerance_hours": 48.0,
         "baseline_mode": "now",
@@ -98,10 +98,10 @@
     {
       "key": "option_skew",
       "group": "orderflow",
-      "rows": 10875,
+      "rows": 10879,
       "freshness": {
-        "as_of": "2027-01-02T10:00:00Z",
-        "as_of_epoch": 1798884000,
+        "as_of": "2027-01-02T11:00:00Z",
+        "as_of_epoch": 1798887600,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -114,10 +114,10 @@
     {
       "key": "market_watch",
       "group": "orderflow",
-      "rows": 9609,
+      "rows": 9613,
       "freshness": {
-        "as_of": "2027-01-02T10:00:00Z",
-        "as_of_epoch": 1798884000,
+        "as_of": "2027-01-02T11:00:00Z",
+        "as_of_epoch": 1798887600,
         "age_hours": 0.2,
         "is_stale": false,
         "tolerance_hours": 2.0,
@@ -134,7 +134,7 @@
       "freshness": {
         "as_of": "2026-12-31T14:30:00Z",
         "as_of_epoch": 1798727400,
-        "age_hours": 43.7,
+        "age_hours": 44.7,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -150,7 +150,7 @@
       "freshness": {
         "as_of": "2026-12-31T00:00:00Z",
         "as_of_epoch": 1798675200,
-        "age_hours": 58.2,
+        "age_hours": 59.2,
         "is_stale": false,
         "tolerance_hours": 132.0,
         "baseline_mode": "now",
@@ -166,7 +166,7 @@
       "freshness": {
         "as_of": "2027-01-01T00:00:00Z",
         "as_of_epoch": 1798761600,
-        "age_hours": 34.2,
+        "age_hours": 35.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -182,7 +182,7 @@
       "freshness": {
         "as_of": "2027-01-02T02:00:00Z",
         "as_of_epoch": 1798855200,
-        "age_hours": 8.2,
+        "age_hours": 9.2,
         "is_stale": false,
         "tolerance_hours": 72.0,
         "baseline_mode": "now",
@@ -194,6 +194,26 @@
   ],
   "data_layers_note": "`fresh` 是「这张表在容忍内」。容忍各不相同（一把尺子量不了四张表），所以别拿一个阈值重算；`is_stale=null` = 取不到，**不是**「新鲜」。",
   "research_log": [
+    {
+      "date": "2027-01-02",
+      "line": "第 98 槽裁决：那个仓库最硬的一家，作者那一年 +196%，之前五年 -96%，关掉"
+    },
+    {
+      "date": "2027-01-02",
+      "line": "第 96、97 槽裁决：龙头战法、15 分钟急动追单都关掉；第 98 槽规格：涨幅第一加均线上穿"
+    },
+    {
+      "date": "2027-01-02",
+      "line": "第 95 槽裁决：BTCDOM 的高资金费是在付除法那块好处，关掉；第 96、97 槽规格：龙头战法、15 分钟急动追单"
+    },
+    {
+      "date": "2027-01-02",
+      "line": "第 95 槽规格：空 BTCDOM 收资金费，用 BTC 和七个大币对冲"
+    },
+    {
+      "date": "2027-01-02",
+      "line": "展示站数据：2027-01-02T10:12:08Z"
+    },
     {
       "date": "2027-01-02",
       "line": "Readouts snapshot 2027-01-02"
@@ -333,30 +353,10 @@
     {
       "date": "2027-01-02",
       "line": "第 89 槽规格：顺势规则只用在 BTC 上，看做空那边站不站得住，再和联合状态合起来看"
-    },
-    {
-      "date": "2027-01-02",
-      "line": "第 88 槽：核对持仓时允许差 5 分钟（币安重发过文件，标签挪了），仍没看过盈亏"
-    },
-    {
-      "date": "2027-01-02",
-      "line": "第 88 槽规格改一次（仍没看过任何盈亏数）：只看 BTC，别的币只用来验真假"
-    },
-    {
-      "date": "2027-01-02",
-      "line": "第 88 槽规格：大家挤在一边、价格走不动就反着做（4 小时 / 1 小时 / 15 分钟三层）"
-    },
-    {
-      "date": "2027-01-02",
-      "line": "Readouts snapshot 2027-01-02"
-    },
-    {
-      "date": "2027-01-02",
-      "line": "展示站数据：2027-01-01T19:12:09Z"
     }
   ],
   "research_log_dropped": 0,
-  "research_log_merges": 3,
+  "research_log_merges": 4,
   "research_log_note": "`dropped` = 过脱敏闸门被拦下的行数（有东西不该出去）；`merges` = 合并提交标题（不是研究内容）。**两个数不许相加**——混成一个，`dropped` 就不再等于「几行里有东西不该出去」。",
   "q29": {
     "id": "Q29",
